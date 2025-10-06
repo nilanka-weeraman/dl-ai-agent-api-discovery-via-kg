@@ -1,0 +1,22 @@
+# Notebooks
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Archives and large artifacts
+*.tar.gz
+
+# Generated indices/pickles
+**/entity_set_uris.pickle
+**/entity_sets_index.pickle
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

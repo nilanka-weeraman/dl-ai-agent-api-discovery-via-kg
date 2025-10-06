@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_snapshot",
+      "Bash(mkdir:*)",
+      "Bash(curl -o \"L2/ro_shared_data/api_graph_example.png\" \"https://s172-29-12-154p8888.lab-aws-production.deeplearning.ai/files/L2/ro_shared_data/api_graph_example.png?token=7H5kOesTTDj56qCBkZqfmtHIcqgqHM-O0p8lCiVYs7l6gi1u2V9_Lw8Baa83pZ0z\")",
+      "Bash(curl -o \"L2/ro_shared_data/api_knowledge_graph.ttl\" \"https://s172-29-12-154p8888.lab-aws-production.deeplearning.ai/files/L2/ro_shared_data/api_knowledge_graph.ttl?token=7H5kOesTTDj56qCBkZqfmtHIcqgqHM-O0p8lCiVYs7l6gi1u2V9_Lw8Baa83pZ0z\")",
+      "Bash(curl -o \"L2/ro_shared_data/business_processes.ttl\" \"https://s172-29-12-154p8888.lab-aws-production.deeplearning.ai/files/L2/ro_shared_data/business_processes.ttl?token=7H5kOesTTDj56qCBkZqfmtHIcqgqHM-O0p8lCiVYs7l6gi1u2V9_Lw8Baa83pZ0z\")",
+      "Bash(curl -o \"L2/ro_shared_data/entity_set_uris.pickle\" \"https://s172-29-12-154p8888.lab-aws-production.deeplearning.ai/files/L2/ro_shared_data/entity_set_uris.pickle?token=7H5kOesTTDj56qCBkZqfmtHIcqgqHM-O0p8lCiVYs7l6gi1u2V9_Lw8Baa83pZ0z\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

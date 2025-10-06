@@ -1,0 +1,4 @@
+runtime:
+  shell: /bin/bash
+  os: linux
+  path_env: /usr/bin:/bin:/usr/local/bin
